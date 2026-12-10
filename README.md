@@ -17,27 +17,29 @@ Kotlin으로 산업 현장용 Android PDA 앱을 만듭니다.
 
 ## 🛠 Stack
 
-![C#](https://img.shields.io/badge/C%23-.NET_4.8.1-239120?style=flat-square&logo=csharp&logoColor=white)
-![WinForms](https://img.shields.io/badge/WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-.NET_4.8.1-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![WinForms](https://img.shields.io/badge/WinForms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
-![Visual Studio](https://img.shields.io/badge/Visual_Studio_2022-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio_2022-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 <br/>
 
 ## 📦 Projects
 
-- 고문당
-- 금성실업
-- 우리엠
-- 기도스포츠
-- 현대첨단소재
-- 디엔텍
-- Korea Fuel Tech America (KFTA)
+| Client | Work |
+|---|---|
+| 고문당 | WMS · 모니터링 |
+| 금성실업 | 어드민 · PDA |
+| 우리엠 | 어드민 · csvUploader |
+| 기도스포츠 | 자재시스템 · 자재관리 PDA |
+| 현대첨단소재 | 어드민 · PDA |
+| 디엔텍 | 어드민 · POP |
+| Korea Fuel Tech America (KFTA) | 어드민 · PDA |
 
 <br/>
 
@@ -46,12 +48,3 @@ Kotlin으로 산업 현장용 Android PDA 앱을 만듭니다.
 <a href="https://github.com/devxb/gitanimals">
   <img src="https://render.gitanimals.org/farms/mireu9275" width="600" height="300" alt="GitAnimals Farm"/>
 </a>
-
-<br/>
-<br/>
-
----
-
-<div align="center">
-<sub><i>코드는 내가 세상에 남기는 흔적이다.</i></sub>
-</div>
