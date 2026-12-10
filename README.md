@@ -177,6 +177,18 @@ val me = Developer()
 
 ---
 
+## 🐾 GitAnimals Farm
+
+<div align="center">
+
+<a href="https://github.com/devxb/gitanimals">
+  <img src="https://render.gitanimals.org/farms/mireu9275" width="600" height="300" alt="GitAnimals Farm"/>
+</a>
+
+</div>
+
+---
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer&animation=fadeIn" width="100%"/>
